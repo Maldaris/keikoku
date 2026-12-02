@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KEIKOKU — Field</title>
+<link rel="stylesheet" href="../tokens.css"><link rel="stylesheet" href="../components/bundle.css">
+</head><body class="kk">
+<!-- @dsCard group="Controls" height=220 -->
+<style>html,body{margin:0;background:var(--bg-000)}</style>
+<div class="kk" style="padding:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px">
+  <label class="kk-field"><span class="kk-field__label">Case code <span lang="ja">案件番号</span></span><input class="kk-input" id="kk-case" value="C-017"><span class="kk-field__hint">Format C-000</span></label>
+  <label class="kk-field is-error"><span class="kk-field__label">Release date <span lang="ja">発表日</span></span><input class="kk-input" id="kk-date" value="2026.13.01" aria-invalid="true"><span class="kk-field__hint">Month must be 01–12</span></label>
+  <label class="kk-field" style="grid-column:1/-1"><span class="kk-field__label">Summary</span><textarea class="kk-input" id="kk-sum" placeholder="One paragraph, no attribution"></textarea></label>
+</div>
+
+</body></html>

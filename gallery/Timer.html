@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KEIKOKU — Timer</title>
+<link rel="stylesheet" href="../tokens.css"><link rel="stylesheet" href="../components/bundle.css">
+</head><body class="kk">
+<!-- @dsCard group="Displays" height=220 -->
+<style>html,body{margin:0;background:var(--bg-000)}</style>
+<div class="kk" style="padding:20px;display:flex;flex-wrap:wrap;gap:16px">
+  <div class="kk-timer" role="timer" aria-label="Time remaining 4 minutes 59 seconds">
+    <div class="kk-timer__head"><span lang="ja">活動限界まで</span><span class="kk-tag kk-tag--solid">Internal</span><span class="kk-tag kk-tag--muted">External</span></div>
+    <div class="kk-timer__digits">04:59<small>:82</small></div>
+  </div>
+  <div class="kk-timer is-critical" role="timer" aria-label="Time remaining 12 seconds">
+    <div class="kk-timer__head"><span lang="ja">残り時間</span><span class="kk-tag">Critical</span></div>
+    <div class="kk-timer__digits">00:12<small>:07</small></div>
+  </div>
+</div>
+
+</body></html>

@@ -1,0 +1,177 @@
+/* KEIKOKU — generated from tokens.json */
+:root, [data-theme="alert"] {
+  --bg-000: #000000; /* The void. Page ground behind every panel; also the dark half of hazard stripes. */
+  --bg-100: #0c0504; /* Panel, readout and input fill. Tinted toward the theme's primary hue. */
+  --bg-200: #1a0907; /* Raised fills: table header row, hovered rows. */
+  --line: #4a1712; /* Hairline rules, panel edges, table row dividers. Decorative only, never the sole boundary of a control. */
+  --line-strong: #b02c22; /* Frame rules around banners and input edges (3:1 on bg-000 and bg-100). */
+  --phosphor: #f6f1ea; /* Primary text and display titles on bg-000, bg-100, bg-200 and primary-deep. Pair with glow-phosphor on titles. */
+  --phosphor-dim: #c9bfb5; /* Body copy and secondary text on bg-000 and bg-100. */
+  --muted: #9a8a80; /* Labels, placeholders and captions on bg-000, bg-100 and bg-200 (4.5:1 or better). */
+  --ink: #0a0302; /* Text on any filled signal: primary, primary-hot, secondary, signal-go, signal-pattern, signal-unit. */
+  --primary: #e8302a; /* The theme's signal colour. Banner fills, button fills, hazard stripes, live hex cells, meter fill. Text on it is ink. */
+  --primary-hot: #ff5a4a; /* The brightest cell: hot hex, hovered button, and primary-coloured text on bg-000/bg-100 (glowing readouts, JP tags). */
+  --primary-deep: #7a1510; /* Resting hex cells and mid-tone fills. phosphor text reads on it. */
+  --primary-dark: #330a07; /* Dim hex cells, empty meter segments, alert-row tint, the 警告 tag box fill. */
+  --secondary: #f2a43a; /* The counter-signal fill: info bar, secondary buttons. Text on it is ink. */
+  --secondary-text: #f2a43a; /* Counter-signal text on bg-000/bg-100: notes under titles, table heads. */
+  --signal-go: #3fe07a; /* Approve / nominal state fill (vote 'yes', lamp on). Always paired with a word such as 承認 or NOMINAL; ink text on it. */
+  --signal-pattern: #3fd2ff; /* Identified-pattern / info state. Use sparingly as a third hue; ink text on it. */
+  --signal-unit: #9b6cff; /* Unit / ownership accent, one per screen at most; ink text on it. */
+  --glow-phosphor: 0 0 1px rgba(255,255,255,0.9), 0 0 18px rgba(255,240,230,0.35); /* Text glow on phosphor titles and kickers. */
+  --glow-primary: 0 0 12px rgba(255,70,50,0.6); /* Text glow on primary-hot readouts and timers. */
+}
+[data-theme="standby"] {
+  --bg-100: #0c0803;
+  --bg-200: #1a1006;
+  --line: #4a3112;
+  --line-strong: #a36a1e;
+  --primary: #f29a2e;
+  --primary-hot: #ffc266;
+  --primary-deep: #74460b;
+  --primary-dark: #2f1d05;
+  --secondary: #e8302a;
+  --secondary-text: #ff5a4a;
+  --glow-primary: 0 0 12px rgba(255,180,70,0.55);
+}
+[data-theme="sync"] {
+  --bg-100: #030c06;
+  --bg-200: #061a0c;
+  --line: #12482a;
+  --line-strong: #23a356;
+  --primary: #3fe07a;
+  --primary-hot: #8dffaa;
+  --primary-deep: #11602b;
+  --primary-dark: #072a12;
+  --secondary: #f2a43a;
+  --secondary-text: #f2a43a;
+  --glow-primary: 0 0 12px rgba(90,255,140,0.5);
+}
+:root {
+  --space-1: 4px; /* Gap between hex cells; tag inner padding. */
+  --space-2: 8px; /* Banner inner padding; icon-to-label gap. */
+  --space-3: 12px; /* Table cell padding; panel head gap. */
+  --space-4: 16px; /* Panel body padding; minimum page gutter. */
+  --space-6: 24px; /* Button side padding; gap between panels. */
+  --space-8: 32px; /* Gap between title card and its lede. */
+  --space-12: 48px; /* Section separation on poster pages. */
+  --radius-none: 0px; /* Everything. Corners are square or cut, never rounded. */
+  --radius-lamp: 50%; /* Status lamps only. */
+  --hair: 1px; /* Hairline rules and panel edges. */
+  --frame: 2px; /* Frame rules: banner border, panel corner brackets, tags. */
+  --rule-heavy: 4px; /* Table head underline, critical frames. */
+  --cut-sm: 8px; /* Corner cut on buttons. */
+  --cut-lg: 18px; /* Corner cut on large framed panels. */
+  --stripe-pitch: 22px; /* One stripe + one gap in a hazard band. */
+  --hazard-h: 28px; /* Default hazard band height. */
+  --hex-w: 72px; /* Flat-top hex cell width; height is width × 0.866. */
+  --font-display: "Noto Serif Display", "Times New Roman", Times, serif;
+  --font-jp: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-cond: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Barlow Semi Condensed", "Arial Narrow", sans-serif;
+  --font-mono: "Share Tech Mono", ui-monospace, monospace;
+  --text-display-xl: 800 112px/0.86 var(--font-display); /* One title card per screen. Uppercase, compressed (font-stretch 72%), phosphor with glow-phosphor. */
+  --text-display-lg: 800 72px/0.9 var(--font-display); /* Section titles on poster-style pages. */
+  --text-display-md: 700 44px/0.95 var(--font-display); /* Panel-level titles, mobile title card. */
+  --text-kanji-xl: 900 104px/1.05 var(--font-jp); /* Vertical JP column paired with a display title. writing-mode vertical-rl. */
+  --text-kanji-md: 900 40px/1 var(--font-jp); /* Banner tag (警告), vote verdicts (承認 / 否決). */
+  --text-kanji-kicker: 700 22px/1.2 var(--font-jp); /* Kicker above a title: ordinal in archaic numerals (壱 弐 参). */
+  --text-banner: 700 36px/1 var(--font-cond); /* Banner strip text, ink on primary. Always uppercase. */
+  --text-label: 700 16px/1.1 var(--font-cond); /* Panel heads, buttons, info bar items. Uppercase. */
+  --text-micro: 700 13px/1.2 var(--font-cond); /* Notes, tags, table heads. The smallest size in the system. */
+  --text-body-lg: 500 20px/1.4 var(--font-body); /* Lede under a title card, phosphor-dim. */
+  --text-body: 400 17px/1.5 var(--font-body); /* Running text inside panels. */
+  --text-readout: 400 48px/1 var(--font-mono); /* Large numeric readouts and timers, primary-hot with glow-primary. */
+  --text-data: 400 15px/1.4 var(--font-mono); /* Table cells, inputs, codes. */
+}
+.display-xl {
+  font-family: var(--font-display);
+  font-size: 112px;
+  line-height: 0.86;
+  font-weight: 800;
+  letter-spacing: -0.005em;
+}
+.display-lg {
+  font-family: var(--font-display);
+  font-size: 72px;
+  line-height: 0.9;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+.display-md {
+  font-family: var(--font-display);
+  font-size: 44px;
+  line-height: 0.95;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.kanji-xl {
+  font-family: var(--font-jp);
+  font-size: 104px;
+  line-height: 1.05;
+  font-weight: 900;
+  letter-spacing: 0;
+}
+.kanji-md {
+  font-family: var(--font-jp);
+  font-size: 40px;
+  line-height: 1;
+  font-weight: 900;
+  letter-spacing: 0;
+}
+.kanji-kicker {
+  font-family: var(--font-jp);
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.banner {
+  font-family: var(--font-cond);
+  font-size: 36px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.label {
+  font-family: var(--font-cond);
+  font-size: 16px;
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.micro {
+  font-family: var(--font-cond);
+  font-size: 13px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+.body-lg {
+  font-family: var(--font-body);
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.readout {
+  font-family: var(--font-mono);
+  font-size: 48px;
+  line-height: 1;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.data {
+  font-family: var(--font-mono);
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}

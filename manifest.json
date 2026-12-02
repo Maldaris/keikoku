@@ -1,0 +1,110 @@
+{
+  "manifestVersion": 3,
+  "name": "KEIKOKU",
+  "namespace": "Keikoku",
+  "files": [
+    "components/Button/README.md",
+    "components/DataTable/README.md",
+    "components/Field/README.md",
+    "components/HazardStripe/README.md",
+    "components/HexGrid/README.md",
+    "components/InfoBar/README.md",
+    "components/Meter/README.md",
+    "components/Panel/README.md",
+    "components/Readout/README.md",
+    "components/Scanlines/README.md",
+    "components/StatementPoster/README.md",
+    "components/Tag/README.md",
+    "components/Timer/README.md",
+    "components/TitleCard/README.md",
+    "components/TriVote/README.md",
+    "components/WarningBanner/README.md",
+    "components/bundle.css",
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [
+    {
+      "name": "Button",
+      "group": "Controls",
+      "summary": "A command button with two corners cut on the diagonal at cut-sm."
+    },
+    {
+      "name": "DataTable",
+      "group": "Structure",
+      "summary": "A dense table for logs and case lists."
+    },
+    {
+      "name": "Field",
+      "group": "Controls",
+      "summary": "A labelled text input or textarea."
+    },
+    {
+      "name": "HazardStripe",
+      "group": "Signage",
+      "summary": "A diagonal warning band at 45°, drawn entirely in CSS."
+    },
+    {
+      "name": "HexGrid",
+      "group": "Displays",
+      "summary": "A honeycomb display field of flat-topped hex cells."
+    },
+    {
+      "name": "InfoBar",
+      "group": "Signage",
+      "summary": "An amber status strip of short facts, divided by slanted rules."
+    },
+    {
+      "name": "Meter",
+      "group": "Displays",
+      "summary": "A segmented level bar. kk-gauge wraps it with a label and a value."
+    },
+    {
+      "name": "Panel",
+      "group": "Structure",
+      "summary": "A framed container with primary corner brackets, a header strip holding a code, a title and a kanji label, and a body."
+    },
+    {
+      "name": "Readout",
+      "group": "Displays",
+      "summary": "A single large figure with an English label and a kanji label: one key number per box."
+    },
+    {
+      "name": "Scanlines",
+      "group": "Effects",
+      "summary": "Screen effects: CRT scanlines, an edge vignette, a flicker and a blink."
+    },
+    {
+      "name": "StatementPoster",
+      "group": "Pages",
+      "summary": "A complete statement screen built only from KEIKOKU classes: a banner, a title card beside a hex field, an info bar and a framed hazard band, all under kk-crt…",
+      "page": true
+    },
+    {
+      "name": "Tag",
+      "group": "Signage",
+      "summary": "A boxed label for status, category or a kanji stamp."
+    },
+    {
+      "name": "Timer",
+      "group": "Displays",
+      "summary": "A countdown display: large mono digits that glow primary-hot inside a primary frame, with a kanji caption and mode tags."
+    },
+    {
+      "name": "TitleCard",
+      "group": "Signage",
+      "summary": "The main title of a screen: a compressed serif in uppercase that glows phosphor, with a vertical kanji column beside its lower lines and a kanji kicker above."
+    },
+    {
+      "name": "TriVote",
+      "group": "Displays",
+      "summary": "Three deciding units shown side by side, each with a kanji verdict, plus a result row."
+    },
+    {
+      "name": "WarningBanner",
+      "group": "Signage",
+      "summary": "The top strip of a screen."
+    }
+  ],
+  "assetGroups": []
+}

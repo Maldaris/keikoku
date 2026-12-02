@@ -1,0 +1,41 @@
+<!-- @dsCard height=288 -->
+<style>
+html,body{margin:0;background:var(--bg-000)}
+.cv{position:relative;width:960px;height:288px;overflow:hidden;background:var(--bg-000)}
+.cv svg{position:absolute;left:480px;top:0;width:480px;height:288px}
+.cv-text{position:absolute;left:40px;bottom:32px;width:440px}
+.cv-name{margin:0;font-family:var(--font-display);font-weight:800;font-stretch:72%;font-size:104px;line-height:.92;color:var(--phosphor);text-shadow:var(--glow-phosphor)}
+.cv-tag{margin:var(--space-2) 0 0;font:500 14px/1.3 var(--font-body);color:var(--muted)}
+.f-primary{fill:var(--primary)}
+.f-deep{fill:var(--primary-deep)}
+.f-dark{fill:var(--primary-dark)}
+.f-secondary{fill:var(--secondary)}
+.f-phosphor{fill:var(--phosphor)}
+.f-ground{fill:var(--bg-000)}
+.f-stripe{fill:url(#cv-stripe)}
+</style>
+<div class="cv">
+  <!--
+    blocks: primary 280×132, primary-deep 184×196 (bleeds right), secondary 280×48, primary-dark 280×32 (bleeds bottom), phosphor 72×32; sides are multiples of space-4/space-12
+    arrangement: modular stack, the deep slab bleeding off the right edge, like the banner / field / info-bar stack of a statement screen
+    pattern: hazard stripes at stripe-pitch (22px) in a hazard-h (28px) band across the top, because the system is loud signage and the 45° band is its signature
+    steps and radii: gaps space-4 (16px), stripe-pitch 22, hazard-h 28, radius-none on every block
+  -->
+  <svg viewBox="0 0 480 288" aria-hidden="true">
+    <defs>
+      <pattern id="cv-stripe" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+        <rect class="f-primary" width="11" height="22"/>
+      </pattern>
+    </defs>
+    <rect class="f-stripe" x="0" y="0" width="480" height="28"/>
+    <rect class="f-primary" x="0" y="44" width="280" height="132"/>
+    <rect class="f-deep" x="296" y="44" width="184" height="196"/>
+    <rect class="f-secondary" x="0" y="192" width="280" height="48"/>
+    <rect class="f-dark" x="0" y="256" width="280" height="32"/>
+    <rect class="f-phosphor" x="296" y="256" width="72" height="32"/>
+  </svg>
+  <div class="cv-text">
+    <p class="cv-name">KEIKOKU</p>
+    <p class="cv-tag">Warning-panel UI in CSS: hazard bands, compressed serifs, hex fields.</p>
+  </div>
+</div>

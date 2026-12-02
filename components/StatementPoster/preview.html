@@ -1,0 +1,69 @@
+<!-- @dsCard group="Pages" height=700 width=1200 page subtitle="Every band composed into one screen" -->
+<style>
+html,body{margin:0;background:var(--bg-000)}
+.sp{display:grid;grid-template-rows:auto 1fr auto auto;gap:14px;min-height:700px;padding-block:14px}
+.sp-main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0;border-top:var(--hair) solid var(--line)}
+.sp-left{padding:36px 40px 28px;border-right:var(--hair) solid var(--line-strong);display:grid;align-content:start;gap:0}
+.sp-left .kk-lede{margin-top:32px}
+.sp-left .kk-note{margin-top:14px}
+.sp-right{position:relative;min-height:420px}
+.sp-right .kk-hexgrid{position:absolute;inset:0;align-items:center;padding:0}
+@media (max-width:760px){.sp-main{grid-template-columns:minmax(0,1fr)}.sp-left{padding:24px 16px;border-right:0}.sp-right{min-height:280px}.sp-right .kk-hexgrid{--hex-w:80px!important}}
+</style>
+<div class="kk kk-crt sp">
+  <header class="kk-banner">
+    <span class="kk-hazard" aria-hidden="true"></span>
+    <span class="kk-banner__tag" lang="ja">警告</span>
+    <span class="kk-banner__text">Statement 01 • Not yet published</span>
+    <span class="kk-hazard kk-hazard--inverse" aria-hidden="true"></span>
+  </header>
+  <main class="sp-main">
+    <div class="sp-left">
+      <p class="kk-kicker" lang="ja">第壱項</p>
+      <div class="kk-title">
+        <h1 class="kk-title__lead">Cryptography</h1>
+        <p class="kk-title__en">Incident<br>Review<br>Group</p>
+        <p class="kk-title__jp" lang="ja" aria-hidden="true">暗号事<br>案審査</p>
+      </div>
+      <p class="kk-lede">A group of cryptographers who examine new cryptanalytic results and help others work through what they mean.</p>
+      <p class="kk-note">Advises on disclosure, communication and resilience</p>
+    </div>
+    <div class="sp-right">
+      <div class="kk-hexgrid" id="sp-hex" style="--hex-w:118px" role="img" aria-label="Statement 01, unpublished"></div>
+    </div>
+  </main>
+  <div class="kk-infobar"><span>cirg.org</span><span>21 members</span><span>contact@cirg.org</span><span>Data 2026.11.29</span></div>
+  <span class="kk-hazard kk-hazard--framed kk-hazard--thin" style="height:22px" aria-hidden="true"></span>
+</div>
+<script>
+{
+  const COLS = 7, ROWS = 6, mid = 3;
+  const special = {
+    "2,2": ["live", "Statement"],
+    "3,2": ["void", "未発表"],
+    "4,2": ["live value", "01"],
+    "3,1": ["hot", ""],
+    "3,3": ["hot", ""],
+    "2,3": ["live", ""],
+    "4,3": ["live", ""]
+  };
+  const el = document.getElementById("sp-hex");
+  let html = "";
+  for (let c = 0; c < COLS; c++) {
+    html += '<div class="kk-hexcol">';
+    for (let r = 0; r < ROWS; r++) {
+      const s = special[c + "," + r];
+      if (s) {
+        const mods = s[0].split(" ").map(m => "kk-hex--" + m).join(" ");
+        const label = s[0] === "void" ? '<span lang="ja">' + s[1] + "</span>" : s[1];
+        html += '<i class="kk-hex ' + mods + '">' + label + "</i>";
+      } else {
+        const d = Math.abs(c - mid) + Math.abs(r - 2.3);
+        html += '<i class="kk-hex' + (d > 3.2 ? " kk-hex--dim" : "") + '"></i>';
+      }
+    }
+    html += "</div>";
+  }
+  el.innerHTML = html;
+}
+</script>
